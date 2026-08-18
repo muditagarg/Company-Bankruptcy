@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-18T04:11:57Z",
+  "_captured_run_id": "r_4c0b155f715a4151ab3e5b8933938dc2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: DATA work.bankruptcy",
+    "NOTE: Processing inline DATALINES (40 lines)",
+    "NOTE: Read 40 rows from DATALINES.",
+    "NOTE: Wrote work.bankruptcy (40 rows, 11 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

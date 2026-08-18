@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_reg_vif",
+  "source_file": "Bankruptcy Code (1).sas",
+  "source_blob_sha": "b8c64d107f3441556f4089e75965b601c5316de0",
+  "source_commit": "ff10ae9660f26e97a7044776a9e9ecc58b8e626c",
+  "notes": "Multicollinearity check on the reduced ratio set: PROC REG with the VIF option (the author's own vif<10 rule-of-thumb comment), then PROC FREQ, PROC UNIVARIATE, and a PROC LOGISTIC refit with the effect plot -- all unchanged from the source. Inline DATA step (40 synthetic rows) replaces the source's PROC IMPORT."
+}

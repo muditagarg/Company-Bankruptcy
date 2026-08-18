@@ -1,0 +1,51 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.bankruptcy
+
+NOTE: Processing inline DATALINES (40 lines)
+
+NOTE: Read 40 rows from DATALINES.
+NOTE: Wrote work.bankruptcy (40 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to under sampling and random sampling .
+NOTE: PROC SQL 
+
+NOTE: Table work.filter created.
+NOTE: PROC SQL statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC SQL 
+
+NOTE: Table work.filter1 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=WORK.FILTER1
+
+NOTE: Read 32 rows from WORK.FILTER1.
+NOTE: Wrote WORK.SORTTempTableSorted (32 rows, 11 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SURVEYSELECT data=WORK.SORTTempTableSorted
+
+NOTE: PROC SURVEYSELECT completed.
+NOTE: PROC PRINT data=work.bankrupt0
+
+NOTE: PROC PRINT completed: 20 observations printed, 12 variables
+NOTE: PROC DELETE datasets=WORK.SORTTempTableSorted
+
+NOTE: Deleting WORK.SORTTEMPTABLESORTED (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA work.combine
+
+
+NOTE: Read 8 rows from WORK.FILTER.
+NOTE: Read 20 rows from WORK.bankrupt0.
+NOTE: Wrote work.combine (28 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

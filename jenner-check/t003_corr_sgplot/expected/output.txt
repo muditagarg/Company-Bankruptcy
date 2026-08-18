@@ -1,0 +1,48 @@
+                                    checking the correlation between these variables
+
+                    The CORR Procedure
+          11 Variables:    bankrupt   NetIncometoTotalAssets   CashFlowtoLiability   CashTurnoverRate   Npbeforetax   FixedAssetsTurnoverFreq   Cash   NetValuePerShare(C)   Assets   RetainedEarningstototalAssets   NetWorthTurnoverRate(times)
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+bankrupt                             40   0.20000   0.40510   8.00000   0.00000   1.00000
+NetIncometoTotalAssets               40   0.35251   0.12146  14.10057   0.13128   0.52749
+CashFlowtoLiability                  40   0.36887   0.16516  14.75465   0.00100   0.63013
+CashTurnoverRate                     40   0.38594   0.10301  15.43759   0.20400   0.64546
+Npbeforetax                          40   0.35447   0.16165  14.17881   0.00100   0.65722
+FixedAssetsTurnoverFreq              40   0.40275   0.11855  16.11018   0.16886   0.62123
+Cash                                 40   0.38868   0.11386  15.54703   0.14547   0.58409
+NetValuePerShare(C)                  40   0.39044   0.11888  15.61741   0.19616   0.62441
+Assets                               40   0.39405   0.09271  15.76203   0.24046   0.60294
+RetainedEarningstototalAssets        40   0.32405   0.13886  12.96182   0.07120   0.63126
+NetWorthTurnoverRate(times)          40   0.37652   0.13513  15.06069   0.00100   0.57137
+   Pearson Correlation Coefficients, N = 40
+          Prob > |r| under H0: Rho=0
+            bankrupt  NetIncometoTotalAssets  CashFlowtoLiability  CashTurnoverRate  Npbeforetax  FixedAssetsTurnoverFreq      Cash  NetValuePerShare(C)    Assets  RetainedEarningstototalAssets  NetWorthTurnoverRate(times)
+--------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------
+bankrupt   1.00000  -0.56315  -0.76568  -0.35564  -0.67613   0.07892   0.12285  -0.08900  -0.13477  -0.64317  -0.70015
+              .       0.0002    <.0001    0.0243    <.0001    0.6284    0.4501    0.5850    0.4070    <.0001    <.0001
+NetIncometoTotalAssets  -0.56315   1.00000   0.54491   0.36886   0.37079  -0.13107   0.00418  -0.02776   0.27263   0.39770   0.46820
+            0.0002      .       0.0003    0.0192    0.0185    0.4201    0.9796    0.8650    0.0888    0.0110    0.0023
+CashFlowtoLiability  -0.76568   0.54491   1.00000   0.36565   0.45061   0.09172  -0.14268  -0.19755   0.20929   0.44259   0.56949
+            <.0001    0.0003      .       0.0203    0.0035    0.5735    0.3798    0.2218    0.1949    0.0042    0.0001
+CashTurnoverRate  -0.35564   0.36886   0.36565   1.00000   0.07418  -0.27696  -0.10617  -0.08619  -0.02277   0.34030   0.24003
+            0.0243    0.0192    0.0203      .       0.6492    0.0836    0.5144    0.5969    0.8891    0.0317    0.1357
+Npbeforetax  -0.67613   0.37079   0.45061   0.07418   1.00000  -0.14046  -0.15314   0.08065   0.12767   0.42447   0.59789
+            <.0001    0.0185    0.0035    0.6492      .       0.3873    0.3455    0.6208    0.4324    0.0063    <.0001
+FixedAssetsTurnoverFreq   0.07892  -0.13107   0.09172  -0.27696  -0.14046   1.00000  -0.09785  -0.12601  -0.34232  -0.14399  -0.01061
+            0.6284    0.4201    0.5735    0.0836    0.3873      .       0.5481    0.4385    0.0306    0.3754    0.9482
+Cash       0.12285   0.00418  -0.14268  -0.10617  -0.15314  -0.09785   1.00000  -0.10485   0.32976  -0.18251  -0.02418
+            0.4501    0.9796    0.3798    0.5144    0.3455    0.5481      .       0.5196    0.0377    0.2597    0.8822
+NetValuePerShare(C)  -0.08900  -0.02776  -0.19755  -0.08619   0.08065  -0.12601  -0.10485   1.00000  -0.20511   0.06302   0.16774
+            0.5850    0.8650    0.2218    0.5969    0.6208    0.4385    0.5196      .       0.2042    0.6992    0.3009
+Assets    -0.13477   0.27263   0.20929  -0.02277   0.12767  -0.34232   0.32976  -0.20511   1.00000   0.07570   0.03044
+            0.4070    0.0888    0.1949    0.8891    0.4324    0.0306    0.0377    0.2042      .       0.6424    0.8521
+RetainedEarningstototalAssets  -0.64317   0.39770   0.44259   0.34030   0.42447  -0.14399  -0.18251   0.06302   0.07570   1.00000   0.38945
+            <.0001    0.0110    0.0042    0.0317    0.0063    0.3754    0.2597    0.6992    0.6424      .       0.0130
+NetWorthTurnoverRate(times)  -0.70015   0.46820   0.56949   0.24003   0.59789  -0.01061  -0.02418   0.16774   0.03044   0.38945   1.00000
+            <.0001    0.0023    0.0001    0.1357    <.0001    0.9482    0.8822    0.3009    0.8521    0.0130      .
+                                    checking the correlation between these variables
+
+                                    checking the correlation between these variables
+

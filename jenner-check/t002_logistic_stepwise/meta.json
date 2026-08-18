@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_logistic_stepwise",
+  "source_file": "Bankruptcy Code (1).sas",
+  "source_blob_sha": "b8c64d107f3441556f4089e75965b601c5316de0",
+  "source_commit": "ff10ae9660f26e97a7044776a9e9ecc58b8e626c",
+  "notes": "The script's main model: PROC LOGISTIC SELECTION=STEPWISE SLENTRY=0.05 over all ~76 financial ratios, variable list and options unchanged from the source. Inline DATA step (35 synthetic rows, same name-literal columns) replaces the source's PROC IMPORT since the runner uploads only SAS source text and the source CSV was never committed."
+}

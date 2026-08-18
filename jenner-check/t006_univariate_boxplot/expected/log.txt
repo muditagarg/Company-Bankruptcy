@@ -1,0 +1,43 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.bankruptcy
+
+NOTE: Processing inline DATALINES (40 lines)
+
+NOTE: Read 40 rows from DATALINES.
+NOTE: Wrote work.bankruptcy (40 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.combine
+
+
+NOTE: Read 40 rows from work.bankruptcy.
+NOTE: Wrote work.combine (40 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to work.combine mirrors the source script's balanced sample.
+NOTE: PROC UNIVARIATE
+NOTE: PROC CORR data=work.combine
+
+NOTE: PROC SORT data=WORK.COMBINE
+
+NOTE: Read 40 rows from WORK.COMBINE.
+NOTE: Wrote WORK.TempSorted4877 (40 rows, 11 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC BOXPLOT data=WORK.TempSorted4877
+
+NOTE: ODS plot written: boxplot.spec.json
+NOTE: ODS plot written: boxplot_1.spec.json
+NOTE: ODS plot written: boxplot_2.spec.json
+NOTE: ODS plot written: boxplot_3.spec.json
+NOTE: ODS plot written: boxplot_4.spec.json
+NOTE: ODS plot written: boxplot_5.spec.json
+NOTE: ODS plot written: boxplot_6.spec.json
+NOTE: ODS plot written: boxplot_7.spec.json
+NOTE: ODS plot written: boxplot_8.spec.json
+NOTE: ODS plot written: boxplot_9.spec.json
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting TEMPSORTED4877 (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
