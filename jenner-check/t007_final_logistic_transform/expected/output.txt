@@ -1,0 +1,693 @@
+                                 applying step wise regression on the balanced dataset
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.BANKRUPTCY 
+Response Variable          bankrupt        
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        40
+Number of Observations Used        40
+
+            Response Profile            
+  Probability modeled is bankrupt='0'   
+
+Ordered Value  bankrupt  Total Frequency
+-------------  --------  ---------------
+            1  0                      32
+            2  1                       8
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC           9.239
+-2 Log L      3.239
+SC           14.306
+
+                           Analysis of Maximum Likelihood Estimates                           
+
+Parameter                            DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+-----------------------------  --------  --------  --------------  ---------------  ----------
+Intercept                             1   -7.4644          3.2004           5.4399      0.0197
+CashFlowtoLiability                   1   16.9558          7.9043           4.6016      0.0319
+RetainedEarningstototalAssets         1   16.1315          9.2263           3.0570      0.0804
+
+                          Odds Ratio Estimates                           
+
+                                               95% Wald Confidence Limits
+Effect                         Point Estimate                            
+-----------------------------  --------------  ------------  ------------
+CashFlowtoLiability                  >999.999         4.322      >999.999
+RetainedEarningstototalAssets        >999.999         0.142      >999.999
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant     100.0  Somers' D     1.000
+Percent Discordant       0.0  Gamma         1.000
+Percent Tied             0.0  Tau-a         0.328
+Pairs                    256  c             1.000
+
+                Summary of Stepwise Selection                
+
+    Step  Effect    Variable                       Pr > ChiSq
+--------  --------  -----------------------------  ----------
+       1  Entered   CashFlowtoLiability                0.1158
+       2  Entered   RetainedEarningstototalAssets      1.0000
+
+     Variables Selected      
+
+Variable                     
+-----------------------------
+CashFlowtoLiability          
+RetainedEarningstototalAssets
+
+                                 applying step wise regression on the balanced dataset
+
+                    The CORR Procedure
+          6 Variables:    Npbeforetax   CashFlowtoLiability   CashTurnoverRate   Assets   NetWorthTurnoverRate(times)   bankrupt
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+Npbeforetax                        40   0.35447   0.16165  14.17881   0.00100   0.65722
+CashFlowtoLiability                40   0.36887   0.16516  14.75465   0.00100   0.63013
+CashTurnoverRate                   40   0.38594   0.10301  15.43759   0.20400   0.64546
+Assets                             40   0.39405   0.09271  15.76203   0.24046   0.60294
+NetWorthTurnoverRate(times)        40   0.37652   0.13513  15.06069   0.00100   0.57137
+bankrupt                           40   0.20000   0.40510   8.00000   0.00000   1.00000
+   Pearson Correlation Coefficients, N = 40
+          Prob > |r| under H0: Rho=0
+            Npbeforetax  CashFlowtoLiability  CashTurnoverRate    Assets  NetWorthTurnoverRate(times)  bankrupt
+--------  --------  --------  --------  --------  --------  --------
+Npbeforetax   1.00000   0.45061   0.07418   0.12767   0.59789  -0.67613
+              .       0.0035    0.6492    0.4324    <.0001    <.0001
+CashFlowtoLiability   0.45061   1.00000   0.36565   0.20929   0.56949  -0.76568
+            0.0035      .       0.0203    0.1949    0.0001    <.0001
+CashTurnoverRate   0.07418   0.36565   1.00000  -0.02277   0.24003  -0.35564
+            0.6492    0.0203      .       0.8891    0.1357    0.0243
+Assets     0.12767   0.20929  -0.02277   1.00000   0.03044  -0.13477
+            0.4324    0.1949    0.8891      .       0.8521    0.4070
+NetWorthTurnoverRate(times)   0.59789   0.56949   0.24003   0.03044   1.00000  -0.70015
+            <.0001    0.0001    0.1357    0.8521      .       <.0001
+bankrupt  -0.67613  -0.76568  -0.35564  -0.13477  -0.70015   1.00000
+            <.0001    <.0001    0.0243    0.4070    <.0001      .
+                                 applying step wise regression on the balanced dataset
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.FINAL      
+Response Variable          bankrupt        
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        40
+Number of Observations Used        40
+
+            Response Profile            
+  Probability modeled is bankrupt='0'   
+
+Ordered Value  bankrupt  Total Frequency
+-------------  --------  ---------------
+            1  0                      32
+            2  1                       8
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC          17.758
+-2 Log L      5.758
+SC           27.891
+
+                          Analysis of Maximum Likelihood Estimates                          
+
+Parameter                          DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------------------------  --------  --------  --------------  ---------------  ----------
+Intercept                           1   -7.1007          4.2836           2.7478      0.0974
+CashFlowtoLiability                 1    7.7438          4.7798           2.6247      0.1052
+CashTurnoverRate                    1    4.2736          7.5869           0.3173      0.5732
+Npbeforetax                         1   10.1793          7.2548           1.9688      0.1606
+Assets                              1    0.6742          7.7321           0.0076      0.9305
+NetWorthTurnoverRate(times)         1    2.8218          7.4374           0.1439      0.7044
+
+                     Odds Ratio Estimates                      
+
+                                     95% Wald Confidence Limits
+Effect               Point Estimate                            
+-------------------  --------------  ------------  ------------
+CashFlowtoLiability        >999.999         0.197      >999.999
+CashTurnoverRate             71.782        <0.001      >999.999
+Npbeforetax                >999.999         0.018      >999.999
+Assets                        1.962        <0.001      >999.999
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant     100.0  Somers' D     1.000
+Percent Discordant       0.0  Gamma         1.000
+Percent Tied             0.0  Tau-a         0.328
+Pairs                    256  c             1.000
+
+                                 applying step wise regression on the balanced dataset
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  Npbeforetax
+
+                                                        Moments
+
+N                                 40    Sum Weights                       40
+Mean                        0.354470    Sum Observations           14.178810
+Std Deviation               0.161648    Variance                    0.026130
+Skewness                   -0.113826    Kurtosis                   -0.380151
+Uncorrected SS              6.045038    Corrected SS                1.019072
+Coeff Variation            45.602671    Std Error Mean              0.025559
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.354470  Std Deviation  0.161648
+Median    0.346705  Variance       0.026130
+Mode             .  Range          0.656220
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.001000
+1%          0.001000
+5%          0.063005
+10%         0.145165
+25% Q1      0.249750
+50% Median  0.346705
+75% Q3      0.450045
+90%         0.591850
+95%         0.614695
+99%         0.657220
+100% Max    0.657220
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.001000        22  0.587530        26
+0.032190        40  0.596170        33
+0.093820        32  0.608020        24
+0.114270        35  0.621370        18
+0.176060         4  0.657220        21
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  13.86883    Pr > |t|    <.0001
+                                    Sign           M        20    Pr >= |M|   <.0001
+                                    Signed Rank    S       410    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                             Variable:  CashFlowtoLiability
+
+                                                        Moments
+
+N                                 40    Sum Weights                       40
+Mean                        0.368866    Sum Observations           14.754650
+Std Deviation               0.165157    Variance                    0.027277
+Skewness                   -0.569600    Kurtosis                   -0.606844
+Uncorrected SS              6.506287    Corrected SS                1.063794
+Coeff Variation            44.774174    Std Error Mean              0.026114
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.368866  Std Deviation  0.165157
+Median    0.391600  Variance       0.027277
+Mode             .  Range          0.629130
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.001000
+1%          0.001000
+5%          0.056980
+10%         0.120070
+25% Q1      0.229080
+50% Median  0.391600
+75% Q3      0.503430
+90%         0.555760
+95%         0.585265
+99%         0.630130
+100% Max    0.630130
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.001000        13  0.545220        19
+0.038220        35  0.566300         6
+0.075740         4  0.575480         8
+0.098990        40  0.595050        23
+0.141150        22  0.630130        36
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  14.12545    Pr > |t|    <.0001
+                                    Sign           M        20    Pr >= |M|   <.0001
+                                    Signed Rank    S       410    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                              Variable:  CashTurnoverRate
+
+                                                        Moments
+
+N                                 40    Sum Weights                       40
+Mean                        0.385940    Sum Observations           15.437590
+Std Deviation               0.103012    Variance                    0.010611
+Skewness                    0.498141    Kurtosis                   -0.086655
+Uncorrected SS              6.371827    Corrected SS                0.413847
+Coeff Variation            26.691203    Std Error Mean              0.016288
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.385940  Std Deviation  0.103012
+Median    0.376175  Variance       0.010611
+Mode             .  Range          0.441460
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.204000
+1%          0.204000
+5%          0.230405
+10%         0.267065
+25% Q1      0.305210
+50% Median  0.376175
+75% Q3      0.447110
+90%         0.521850
+95%         0.576525
+99%         0.645460
+100% Max    0.645460
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.204000        39  0.516870         8
+0.227130        17  0.526830        14
+0.233680        20  0.547950        36
+0.262600        25  0.605100        12
+0.271530        35  0.645460        30
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  23.69528    Pr > |t|    <.0001
+                                    Sign           M        20    Pr >= |M|   <.0001
+                                    Signed Rank    S       410    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  Assets
+
+                                                        Moments
+
+N                                 40    Sum Weights                       40
+Mean                        0.394051    Sum Observations           15.762030
+Std Deviation               0.092711    Variance                    0.008595
+Skewness                    0.510871    Kurtosis                   -0.145537
+Uncorrected SS              6.546256    Corrected SS                0.335216
+Coeff Variation            23.527609    Std Error Mean              0.014659
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.394051  Std Deviation  0.092711
+Median    0.387675  Variance       0.008595
+Mode             .  Range          0.362480
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.240460
+1%          0.240460
+5%          0.248345
+10%         0.297350
+25% Q1      0.318885
+50% Median  0.387675
+75% Q3      0.458015
+90%         0.508245
+95%         0.593470
+99%         0.602940
+100% Max    0.602940
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.240460        31  0.495490         9
+0.246970        29  0.521000        19
+0.249720        36  0.591250        16
+0.296170        25  0.595690        39
+0.298530        20  0.602940        23
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  26.88142    Pr > |t|    <.0001
+                                    Sign           M        20    Pr >= |M|   <.0001
+                                    Signed Rank    S       410    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                         Variable:  NetWorthTurnoverRate(times)
+
+                                                        Moments
+
+N                                 40    Sum Weights                       40
+Mean                        0.376517    Sum Observations           15.060690
+Std Deviation               0.135130    Variance                    0.018260
+Skewness                   -0.896564    Kurtosis                    0.802066
+Uncorrected SS              6.382758    Corrected SS                0.712149
+Coeff Variation            35.889562    Std Error Mean              0.021366
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.376517  Std Deviation  0.135130
+Median    0.393490  Variance       0.018260
+Mode             .  Range          0.570370
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.001000
+1%          0.001000
+5%          0.094935
+10%         0.199640
+25% Q1      0.308120
+50% Median  0.393490
+75% Q3      0.478110
+90%         0.530295
+95%         0.562620
+99%         0.571370
+100% Max    0.571370
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.001000        35  0.521020        29
+0.037030        22  0.539570        33
+0.152840        40  0.560760        31
+0.194060        20  0.564480         6
+0.205220        10  0.571370        14
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  17.62227    Pr > |t|    <.0001
+                                    Sign           M        20    Pr >= |M|   <.0001
+                                    Signed Rank    S       410    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  bankrupt
+
+                                                        Moments
+
+N                                 40    Sum Weights                       40
+Mean                        0.200000    Sum Observations            8.000000
+Std Deviation               0.405096    Variance                    0.164103
+Skewness                    1.559086    Kurtosis                    0.450747
+Uncorrected SS              8.000000    Corrected SS                6.400000
+Coeff Variation           202.547873    Std Error Mean              0.064051
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.200000  Std Deviation  0.405096
+Median    0.000000  Variance       0.164103
+Mode      0.000000  Range          1.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.000000
+1%          0.000000
+5%          0.000000
+10%         0.000000
+25% Q1      0.000000
+50% Median  0.000000
+75% Q3      0.000000
+90%         1.000000
+95%         1.000000
+99%         1.000000
+100% Max    1.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.000000         1  1.000000        20
+0.000000         2  1.000000        22
+0.000000         3  1.000000        32
+0.000000         5  1.000000        35
+0.000000         6  1.000000        40
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  3.122499    Pr > |t|    0.0034
+                                    Sign           M         4    Pr >= |M|   0.0078
+                                    Signed Rank    S        18    Pr >= |S|   0.0078
+
+
+                                                The UNIVARIATE Procedure
+                                       Variable:  log_NetWorthTurnoverRate(times)
+
+                                                        Moments
+
+N                                 40    Sum Weights                       40
+Mean                       -1.178640    Sum Observations          -47.145603
+Std Deviation               1.045591    Variance                    1.093260
+Skewness                   -4.628695    Kurtosis                   24.250268
+Uncorrected SS             98.204819    Corrected SS               42.637121
+Coeff Variation           -88.711602    Std Error Mean              0.165322
+
+         Basic Statistical Measures         
+
+Location             Variability            
+--------  ---------  -------------  --------
+Mean      -1.178640  Std Deviation  1.045591
+Median    -0.932705  Variance       1.093260
+Mode              .  Range          6.348037
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      -6.907755
+1%          -6.907755
+5%          -2.587195
+10%         -1.611630
+25% Q1      -1.177812
+50% Median  -0.932705
+75% Q3      -0.737926
+90%         -0.634475
+95%         -0.575156
+99%         -0.559718
+100% Max    -0.559718
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+-6.907755        35  -0.651967        29
+-3.296027        22  -0.616983        33
+-1.878364        40  -0.578462        31
+-1.639588        20  -0.571850         6
+-1.583673        10  -0.559718        14
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  -7.12934    Pr > |t|    <.0001
+                                    Sign           M       -20    Pr >= |M|   <.0001
+                                    Signed Rank    S      -410    Pr >= |S|   <.0001
+
+                                 applying step wise regression on the balanced dataset
+
+                                 applying step wise regression on the balanced dataset
+
+                                                 The BOXPLOT Procedure
+
+Schematic Plots for CashFlowtoLiability
+
+bankrupt              N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+0                    32         0.18         0.37         0.45         0.51         0.63         0.43         0.11
+1                     8         0.00         0.06         0.12         0.19         0.22         0.12         0.08
+------------------------------------------------------------------------------------------------------------
+                                 applying step wise regression on the balanced dataset
+
+                                                 The BOXPLOT Procedure
+
+Schematic Plots for CashTurnoverRate
+
+bankrupt              N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+0                    32         0.20         0.33         0.40         0.48         0.65         0.40         0.10
+1                     8         0.23         0.25         0.30         0.38         0.41         0.31         0.07
+------------------------------------------------------------------------------------------------------------
+                                 applying step wise regression on the balanced dataset
+
+                                                 The BOXPLOT Procedure
+
+Schematic Plots for Npbeforetax
+
+bankrupt              N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+0                    32         0.21         0.31         0.41         0.49         0.66         0.41         0.13
+1                     8         0.00         0.06         0.15         0.21         0.28         0.14         0.09
+------------------------------------------------------------------------------------------------------------
+                                 applying step wise regression on the balanced dataset
+
+                                                 The BOXPLOT Procedure
+
+Schematic Plots for Assets
+
+bankrupt              N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+0                    32         0.24         0.32         0.39         0.46         0.60         0.40         0.10
+1                     8         0.30         0.31         0.35         0.43         0.47         0.37         0.07
+------------------------------------------------------------------------------------------------------------
+                                 applying step wise regression on the balanced dataset
+
+                                                 The BOXPLOT Procedure
+
+Schematic Plots for log_NetWorthTurnoverRate(times)
+
+bankrupt              N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+0                    32        -1.58        -1.02        -0.86        -0.69        -0.56        -0.89         0.24
+1                     8        -6.91        -2.59        -1.53        -1.26        -1.14        -2.35         1.97
+------------------------------------------------------------------------------------------------------------
+                                 applying step wise regression on the balanced dataset
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.TRANSFORM  
+Response Variable          bankrupt        
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        40
+Number of Observations Used        40
+
+            Response Profile            
+  Probability modeled is bankrupt='0'   
+
+Ordered Value  bankrupt  Total Frequency
+-------------  --------  ---------------
+            1  0                      32
+            2  1                       8
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC          17.253
+-2 Log L      5.253
+SC           27.386
+
+                            Analysis of Maximum Likelihood Estimates                            
+
+Parameter                              DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+-------------------------------  --------  --------  --------------  ---------------  ----------
+Intercept                               1   -8.8711          4.9285           3.2399      0.0719
+CashFlowtoLiability                     1    9.3874          5.0319           3.4803      0.0621
+CashTurnoverRate                        1    6.4182          8.2984           0.5982      0.4393
+Npbeforetax                             1   14.7106          8.2371           3.1894      0.0741
+Assets                                  1    0.2125          7.7791           0.0007      0.9782
+log_NetWorthTurnoverRate(times)         1   -0.5598          0.5607           0.9967      0.3181
+
+                     Odds Ratio Estimates                      
+
+                                     95% Wald Confidence Limits
+Effect               Point Estimate                            
+-------------------  --------------  ------------  ------------
+CashFlowtoLiability        >999.999         0.622      >999.999
+CashTurnoverRate            612.878        <0.001      >999.999
+Npbeforetax                >999.999         0.238      >999.999
+Assets                        1.237        <0.001      >999.999
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant     100.0  Somers' D     1.000
+Percent Discordant       0.0  Gamma         1.000
+Percent Tied             0.0  Tau-a         0.328
+Pairs                    256  c             1.000
+

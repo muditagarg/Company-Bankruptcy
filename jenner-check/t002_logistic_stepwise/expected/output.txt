@@ -1,0 +1,64 @@
+                                     using stepwise regression to reduce variables
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.IMPORT     
+Response Variable          bankrupt        
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        35
+Number of Observations Used        35
+
+            Response Profile            
+  Probability modeled is bankrupt='0'   
+
+Ordered Value  bankrupt  Total Frequency
+-------------  --------  ---------------
+            1  0                      30
+            2  1                       5
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC           6.076
+-2 Log L      2.076
+SC            9.187
+
+                          Analysis of Maximum Likelihood Estimates                          
+
+Parameter                          DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------------------------  --------  --------  --------------  ---------------  ----------
+Intercept                           1   -8.3071          4.2287           3.8590      0.0495
+NetWorthTurnoverRate(times)         1   37.0800         16.8342           4.8517      0.0276
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant     100.0  Somers' D     1.000
+Percent Discordant       0.0  Gamma         1.000
+Percent Tied             0.0  Tau-a         0.252
+Pairs                    150  c             1.000
+
+               Summary of Stepwise Selection               
+
+    Step  Effect    Variable                     Pr > ChiSq
+--------  --------  ---------------------------  ----------
+       1  Entered   NetWorthTurnoverRate(times)      0.9998
+
+    Variables Selected     
+
+Variable                   
+---------------------------
+NetWorthTurnoverRate(times)
+

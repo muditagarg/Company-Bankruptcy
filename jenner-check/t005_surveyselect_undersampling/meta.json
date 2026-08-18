@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_surveyselect_undersampling",
+  "source_file": "Bankruptcy Code (1).sas",
+  "source_blob_sha": "b8c64d107f3441556f4089e75965b601c5316de0",
+  "source_commit": "ff10ae9660f26e97a7044776a9e9ecc58b8e626c",
+  "notes": "Class-imbalance handling stage: PROC SQL split into bankrupt=1/bankrupt=0 subsets, PROC SORT, then a stratified PROC SURVEYSELECT (method=urs) undersample of the majority class before recombining with a DATA step -- same technique as the source, sampsize scaled from 220 to 20 to fit this bundle's smaller synthetic sample (8 bankrupt=1 / 32 bankrupt=0 rows, same class-imbalance shape as the real dataset). Inline DATA step replaces the source's PROC IMPORT."
+}

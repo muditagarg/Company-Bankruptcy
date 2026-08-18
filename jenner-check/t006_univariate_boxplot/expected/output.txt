@@ -1,0 +1,1181 @@
+                                work.combine mirrors the source script's balanced sample
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  bankrupt
+
+                                                        Moments
+
+N                                 40    Sum Weights                       40
+Mean                        0.200000    Sum Observations            8.000000
+Std Deviation               0.405096    Variance                    0.164103
+Skewness                    1.559086    Kurtosis                    0.450747
+Uncorrected SS              8.000000    Corrected SS                6.400000
+Coeff Variation           202.547873    Std Error Mean              0.064051
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.200000  Std Deviation  0.405096
+Median    0.000000  Variance       0.164103
+Mode      0.000000  Range          1.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.000000
+1%          0.000000
+5%          0.000000
+10%         0.000000
+25% Q1      0.000000
+50% Median  0.000000
+75% Q3      0.000000
+90%         1.000000
+95%         1.000000
+99%         1.000000
+100% Max    1.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.000000         1  1.000000        20
+0.000000         2  1.000000        22
+0.000000         3  1.000000        32
+0.000000         5  1.000000        35
+0.000000         6  1.000000        40
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  3.122499    Pr > |t|    0.0034
+                                    Sign           M         4    Pr >= |M|   0.0078
+                                    Signed Rank    S        18    Pr >= |S|   0.0078
+
+
+                                                The UNIVARIATE Procedure
+                                           Variable:  NetIncometoTotalAssets
+
+                                                        Moments
+
+N                                 40    Sum Weights                       40
+Mean                        0.352514    Sum Observations           14.100570
+Std Deviation               0.121464    Variance                    0.014754
+Skewness                   -0.237757    Kurtosis                   -1.208651
+Uncorrected SS              5.546042    Corrected SS                0.575390
+Coeff Variation            34.456583    Std Error Mean              0.019205
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.352514  Std Deviation  0.121464
+Median    0.362370  Variance       0.014754
+Mode             .  Range          0.396210
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.131280
+1%          0.131280
+5%          0.144270
+10%         0.187640
+25% Q1      0.244225
+50% Median  0.362370
+75% Q3      0.457235
+90%         0.506450
+95%         0.520470
+99%         0.527490
+100% Max    0.527490
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.131280         4  0.502620        21
+0.138740        22  0.510280        28
+0.149800        27  0.518210         8
+0.179570         2  0.522730        30
+0.195710        20  0.527490         5
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  18.35514    Pr > |t|    <.0001
+                                    Sign           M        20    Pr >= |M|   <.0001
+                                    Signed Rank    S       410    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                             Variable:  CashFlowtoLiability
+
+                                                        Moments
+
+N                                 40    Sum Weights                       40
+Mean                        0.368866    Sum Observations           14.754650
+Std Deviation               0.165157    Variance                    0.027277
+Skewness                   -0.569600    Kurtosis                   -0.606844
+Uncorrected SS              6.506287    Corrected SS                1.063794
+Coeff Variation            44.774174    Std Error Mean              0.026114
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.368866  Std Deviation  0.165157
+Median    0.391600  Variance       0.027277
+Mode             .  Range          0.629130
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.001000
+1%          0.001000
+5%          0.056980
+10%         0.120070
+25% Q1      0.229080
+50% Median  0.391600
+75% Q3      0.503430
+90%         0.555760
+95%         0.585265
+99%         0.630130
+100% Max    0.630130
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.001000        13  0.545220        19
+0.038220        35  0.566300         6
+0.075740         4  0.575480         8
+0.098990        40  0.595050        23
+0.141150        22  0.630130        36
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  14.12545    Pr > |t|    <.0001
+                                    Sign           M        20    Pr >= |M|   <.0001
+                                    Signed Rank    S       410    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                              Variable:  CashTurnoverRate
+
+                                                        Moments
+
+N                                 40    Sum Weights                       40
+Mean                        0.385940    Sum Observations           15.437590
+Std Deviation               0.103012    Variance                    0.010611
+Skewness                    0.498141    Kurtosis                   -0.086655
+Uncorrected SS              6.371827    Corrected SS                0.413847
+Coeff Variation            26.691203    Std Error Mean              0.016288
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.385940  Std Deviation  0.103012
+Median    0.376175  Variance       0.010611
+Mode             .  Range          0.441460
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.204000
+1%          0.204000
+5%          0.230405
+10%         0.267065
+25% Q1      0.305210
+50% Median  0.376175
+75% Q3      0.447110
+90%         0.521850
+95%         0.576525
+99%         0.645460
+100% Max    0.645460
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.204000        39  0.516870         8
+0.227130        17  0.526830        14
+0.233680        20  0.547950        36
+0.262600        25  0.605100        12
+0.271530        35  0.645460        30
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  23.69528    Pr > |t|    <.0001
+                                    Sign           M        20    Pr >= |M|   <.0001
+                                    Signed Rank    S       410    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  Npbeforetax
+
+                                                        Moments
+
+N                                 40    Sum Weights                       40
+Mean                        0.354470    Sum Observations           14.178810
+Std Deviation               0.161648    Variance                    0.026130
+Skewness                   -0.113826    Kurtosis                   -0.380151
+Uncorrected SS              6.045038    Corrected SS                1.019072
+Coeff Variation            45.602671    Std Error Mean              0.025559
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.354470  Std Deviation  0.161648
+Median    0.346705  Variance       0.026130
+Mode             .  Range          0.656220
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.001000
+1%          0.001000
+5%          0.063005
+10%         0.145165
+25% Q1      0.249750
+50% Median  0.346705
+75% Q3      0.450045
+90%         0.591850
+95%         0.614695
+99%         0.657220
+100% Max    0.657220
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.001000        22  0.587530        26
+0.032190        40  0.596170        33
+0.093820        32  0.608020        24
+0.114270        35  0.621370        18
+0.176060         4  0.657220        21
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  13.86883    Pr > |t|    <.0001
+                                    Sign           M        20    Pr >= |M|   <.0001
+                                    Signed Rank    S       410    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                           Variable:  FixedAssetsTurnoverFreq
+
+                                                        Moments
+
+N                                 40    Sum Weights                       40
+Mean                        0.402755    Sum Observations           16.110180
+Std Deviation               0.118550    Variance                    0.014054
+Skewness                   -0.129867    Kurtosis                   -0.984964
+Uncorrected SS              7.036560    Corrected SS                0.548113
+Coeff Variation            29.434884    Std Error Mean              0.018744
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.402755  Std Deviation  0.118550
+Median    0.405300  Variance       0.014054
+Mode             .  Range          0.452370
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.168860
+1%          0.168860
+5%          0.207780
+10%         0.246385
+25% Q1      0.301715
+50% Median  0.405300
+75% Q3      0.490890
+90%         0.560625
+95%         0.567760
+99%         0.621230
+100% Max    0.621230
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.168860        26  0.556300        31
+0.202610        13  0.564950        25
+0.212950        11  0.566520        14
+0.231900        15  0.569000        22
+0.260870        33  0.621230        40
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   21.4866    Pr > |t|    <.0001
+                                    Sign           M        20    Pr >= |M|   <.0001
+                                    Signed Rank    S       410    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  Cash
+
+                                                        Moments
+
+N                                 40    Sum Weights                       40
+Mean                        0.388676    Sum Observations           15.547030
+Std Deviation               0.113864    Variance                    0.012965
+Skewness                   -0.205341    Kurtosis                   -0.585895
+Uncorrected SS              6.548386    Corrected SS                0.505633
+Coeff Variation            29.295297    Std Error Mean              0.018003
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.388676  Std Deviation  0.113864
+Median    0.394425  Variance       0.012965
+Mode             .  Range          0.438620
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.145470
+1%          0.145470
+5%          0.187310
+10%         0.244990
+25% Q1      0.290370
+50% Median  0.394425
+75% Q3      0.463755
+90%         0.546550
+95%         0.571745
+99%         0.584090
+100% Max    0.584090
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.145470        36  0.541580        16
+0.157190         1  0.551520        14
+0.217430        22  0.570340        13
+0.237920        33  0.573150        23
+0.252060        19  0.584090        32
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  21.58898    Pr > |t|    <.0001
+                                    Sign           M        20    Pr >= |M|   <.0001
+                                    Signed Rank    S       410    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                             Variable:  NetValuePerShare(C)
+
+                                                        Moments
+
+N                                 40    Sum Weights                       40
+Mean                        0.390435    Sum Observations           15.617410
+Std Deviation               0.118882    Variance                    0.014133
+Skewness                    0.274266    Kurtosis                   -0.805309
+Uncorrected SS              6.648776    Corrected SS                0.551189
+Coeff Variation            30.448703    Std Error Mean              0.018797
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.390435  Std Deviation  0.118882
+Median    0.381145  Variance       0.014133
+Mode             .  Range          0.428250
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.196160
+1%          0.196160
+5%          0.208805
+10%         0.230720
+25% Q1      0.295020
+50% Median  0.381145
+75% Q3      0.478075
+90%         0.569175
+95%         0.601775
+99%         0.624410
+100% Max    0.624410
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.196160         8  0.563430         5
+0.199540         4  0.574920        33
+0.218070        34  0.593330        29
+0.227180        30  0.610220        11
+0.234260        36  0.624410         2
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  20.77118    Pr > |t|    <.0001
+                                    Sign           M        20    Pr >= |M|   <.0001
+                                    Signed Rank    S       410    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  Assets
+
+                                                        Moments
+
+N                                 40    Sum Weights                       40
+Mean                        0.394051    Sum Observations           15.762030
+Std Deviation               0.092711    Variance                    0.008595
+Skewness                    0.510871    Kurtosis                   -0.145537
+Uncorrected SS              6.546256    Corrected SS                0.335216
+Coeff Variation            23.527609    Std Error Mean              0.014659
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.394051  Std Deviation  0.092711
+Median    0.387675  Variance       0.008595
+Mode             .  Range          0.362480
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.240460
+1%          0.240460
+5%          0.248345
+10%         0.297350
+25% Q1      0.318885
+50% Median  0.387675
+75% Q3      0.458015
+90%         0.508245
+95%         0.593470
+99%         0.602940
+100% Max    0.602940
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.240460        31  0.495490         9
+0.246970        29  0.521000        19
+0.249720        36  0.591250        16
+0.296170        25  0.595690        39
+0.298530        20  0.602940        23
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  26.88142    Pr > |t|    <.0001
+                                    Sign           M        20    Pr >= |M|   <.0001
+                                    Signed Rank    S       410    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                        Variable:  RetainedEarningstototalAssets
+
+                                                        Moments
+
+N                                 40    Sum Weights                       40
+Mean                        0.324045    Sum Observations           12.961820
+Std Deviation               0.138855    Variance                    0.019281
+Skewness                    0.150638    Kurtosis                   -0.419733
+Uncorrected SS              4.952172    Corrected SS                0.751953
+Coeff Variation            42.850604    Std Error Mean              0.021955
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.324045  Std Deviation  0.138855
+Median    0.322995  Variance       0.019281
+Mode             .  Range          0.560060
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.071200
+1%          0.071200
+5%          0.095215
+10%         0.128505
+25% Q1      0.224730
+50% Median  0.322995
+75% Q3      0.407605
+90%         0.526115
+95%         0.558405
+99%         0.631260
+100% Max    0.631260
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.071200         4  0.508670        33
+0.082580        22  0.543560        15
+0.107850        20  0.556960        28
+0.127710        40  0.559850        12
+0.129300        13  0.631260        36
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  14.75955    Pr > |t|    <.0001
+                                    Sign           M        20    Pr >= |M|   <.0001
+                                    Signed Rank    S       410    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                         Variable:  NetWorthTurnoverRate(times)
+
+                                                        Moments
+
+N                                 40    Sum Weights                       40
+Mean                        0.376517    Sum Observations           15.060690
+Std Deviation               0.135130    Variance                    0.018260
+Skewness                   -0.896564    Kurtosis                    0.802066
+Uncorrected SS              6.382758    Corrected SS                0.712149
+Coeff Variation            35.889562    Std Error Mean              0.021366
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.376517  Std Deviation  0.135130
+Median    0.393490  Variance       0.018260
+Mode             .  Range          0.570370
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.001000
+1%          0.001000
+5%          0.094935
+10%         0.199640
+25% Q1      0.308120
+50% Median  0.393490
+75% Q3      0.478110
+90%         0.530295
+95%         0.562620
+99%         0.571370
+100% Max    0.571370
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.001000        35  0.521020        29
+0.037030        22  0.539570        33
+0.152840        40  0.560760        31
+0.194060        20  0.564480         6
+0.205220        10  0.571370        14
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  17.62227    Pr > |t|    <.0001
+                                    Sign           M        20    Pr >= |M|   <.0001
+                                    Signed Rank    S       410    Pr >= |S|   <.0001
+
+
+                    Stem Leaf                     #  Boxplot
+                  0 |00000000000000000000000000000000  32  *
+                  1 |00000000               8  *
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=bankrupt
+           |     +-----+
+           |     |     |
+        0-----*-----0   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+         1+                                  ***** * * ++ *
+          |                                          ++
+          |                                         +
+          |                                       ++
+          |                                     ++
+          |                                   ++
+          |                                 ++
+          |                               ++
+          |                             ++
+          |                           ++
+          |                         ++
+          |                       ++
+          |                      +
+         0+   *    * * **********************
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+                  0 |1111122222222223333333344444444444555555  40   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=NetIncometoTotalAssets
+           |     +-----+
+           |     |     |
+        0.13128-----*-----0.52749   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+    0.5275+                                       +* *    *
+          |                                    ***
+          |                               *****
+          |                            ****++
+          |                          ** ++
+          |                         *+++
+          |                       ***
+          |                     +**
+          |                   +***
+          |                +***
+          |              ++*
+          |           +****
+          |         +*
+    0.1313+   *  ++*
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+                  0 |0000111112223333333334444444455555555556  40  +
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=CashFlowtoLiability
+           |     +-----+
+           |     |     |
+        0.001-----*-----0.63013   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+    0.6301+                                        +++    *
+          |                                     +*+* *
+          |                                  ****
+          |                            ******
+          |                          **+++
+          |                      ****++
+          |                     **++
+          |                   **+
+          |                +++*
+          |             +*****
+          |           ++*
+          |        ++* *
+          |     +++*
+     0.001+  +*+
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+                  0 |2222222222333333333333344444444444555566  40   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=CashTurnoverRate
+           |     +-----+
+           |     |     |
+        0.204-----*-----0.64546   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+    0.6455+                                               * ++
+          |                                          *   +++
+          |                                          ++++
+          |                                      *+*+
+          |                                   ***+
+          |                                 **+
+          |                             ++**
+          |                          +****
+          |                       +***
+          |                   ++***
+          |               ******
+          |            ***+
+          |        *+*++
+     0.204+   *  +++
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+                  0 |0001112222222222333333344444444445555666  40   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=Npbeforetax
+           |     +-----+
+           |     |     |
+        0.001-----*-----0.65722   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+    0.6572+                                           +++ *
+          |                                     ** *+*
+          |                                    *+++
+          |                                 ***
+          |                              ***
+          |                           ***
+          |                       ****
+          |                     **+
+          |                  ***
+          |              ****
+          |           ++*+
+          |        ++* *
+          |     +++*
+     0.001+  +*+
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+                  0 |1222222222333333333444444444444555555556  40   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=FixedAssetsTurnoverFreq
+           |     +-----+
+           |     |     |
+        0.16886-----*-----0.62123   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+    0.6212+                                          +++  *
+          |                                        ++
+          |                                    ***+* *
+          |                                 ***+
+          |                            *****+
+          |                           **++
+          |                        ****
+          |                      **+
+          |                   +***
+          |                +++*
+          |             ******
+          |          ++*
+          |       +*+*
+    0.1689+   *+++
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+                  0 |1122222222233333333334444444444445555555  40   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=Cash
+           |     +-----+
+           |     |     |
+        0.14547-----*-----0.58409   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+    0.5841+                                        *+*+   *
+          |                                     **++
+          |                                   **+
+          |                                +**
+          |                            *****
+          |                         ***+
+          |                       ***
+          |                    ***
+          |                 ++*
+          |               *****
+          |            ***
+          |         +*+
+          |      +++
+    0.1455+   *++  *
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+                  0 |1122222222233333333334444444444555555566  40   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=NetValuePerShare(C)
+           |     +-----+
+           |     |     |
+        0.19616-----*-----0.62441   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+    0.6244+                                          * +++*
+          |                                        *+++
+          |                                     **++
+          |                                  ***+
+          |                                **+
+          |                              +*+
+          |                           +****
+          |                        +***
+          |                      ****
+          |                   ++**
+          |                *****
+          |             +**
+          |          *+**
+    0.1962+   *    *++
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+                  0 |2222223333333333333333444444444444445556  40   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=Assets
+           |     +-----+
+           |     |     |
+        0.24046-----*-----0.60294   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+    0.6029+                                        * *    *++
+          |                                            +++
+          |                                         +++
+          |                                      *++
+          |                                  ++**
+          |                               *****
+          |                            ***
+          |                         +***
+          |                      +***
+          |                   ++***
+          |                +****
+          |            *****
+          |          +++
+    0.2405+   *   +*+*
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+                  0 |0011111222222222233333333333444444455556  40   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=RetainedEarningstototalAssets
+           |     +-----+
+           |     |     |
+        0.0712-----*-----0.63126   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+    0.6313+                                              +*+
+          |                                           +++
+          |                                      * *+*
+          |                                   ***++
+          |                                  +++
+          |                               ****
+          |                           +***
+          |                       ******
+          |                     +**
+          |                  +***
+          |               +***
+          |            ++**
+          |         +*+**
+    0.0712+   *  ++*
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+                  0 |0011222222333333333334444444444555555555  40   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=NetWorthTurnoverRate(times)
+           |     +-----+
+           |     |     |
+        0.15284-----*-----0.57137   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+    0.5714+                                      ++*+*    *
+          |                                   ****
+          |                               ****
+          |                           ****+
+          |                        ****+
+          |                     ***+
+          |                 ****+
+          |                *++
+          |            +***
+          |         +++*
+          |      +++ *
+          |   +++
+          |+++     *
+     0.001+   *
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+                                work.combine mirrors the source script's balanced sample
+
+                    The CORR Procedure
+          11 Variables:    bankrupt   NetIncometoTotalAssets   CashFlowtoLiability   CashTurnoverRate   Npbeforetax   FixedAssetsTurnoverFreq   Cash   NetValuePerShare(C)   Assets   RetainedEarningstototalAssets   NetWorthTurnoverRate(times)
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+bankrupt                             40   0.20000   0.40510   8.00000   0.00000   1.00000
+NetIncometoTotalAssets               40   0.35251   0.12146  14.10057   0.13128   0.52749
+CashFlowtoLiability                  40   0.36887   0.16516  14.75465   0.00100   0.63013
+CashTurnoverRate                     40   0.38594   0.10301  15.43759   0.20400   0.64546
+Npbeforetax                          40   0.35447   0.16165  14.17881   0.00100   0.65722
+FixedAssetsTurnoverFreq              40   0.40275   0.11855  16.11018   0.16886   0.62123
+Cash                                 40   0.38868   0.11386  15.54703   0.14547   0.58409
+NetValuePerShare(C)                  40   0.39044   0.11888  15.61741   0.19616   0.62441
+Assets                               40   0.39405   0.09271  15.76203   0.24046   0.60294
+RetainedEarningstototalAssets        40   0.32405   0.13886  12.96182   0.07120   0.63126
+NetWorthTurnoverRate(times)          40   0.37652   0.13513  15.06069   0.00100   0.57137
+   Pearson Correlation Coefficients, N = 40
+          Prob > |r| under H0: Rho=0
+            bankrupt  NetIncometoTotalAssets  CashFlowtoLiability  CashTurnoverRate  Npbeforetax  FixedAssetsTurnoverFreq      Cash  NetValuePerShare(C)    Assets  RetainedEarningstototalAssets  NetWorthTurnoverRate(times)
+--------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------
+bankrupt   1.00000  -0.56315  -0.76568  -0.35564  -0.67613   0.07892   0.12285  -0.08900  -0.13477  -0.64317  -0.70015
+              .       0.0002    <.0001    0.0243    <.0001    0.6284    0.4501    0.5850    0.4070    <.0001    <.0001
+NetIncometoTotalAssets  -0.56315   1.00000   0.54491   0.36886   0.37079  -0.13107   0.00418  -0.02776   0.27263   0.39770   0.46820
+            0.0002      .       0.0003    0.0192    0.0185    0.4201    0.9796    0.8650    0.0888    0.0110    0.0023
+CashFlowtoLiability  -0.76568   0.54491   1.00000   0.36565   0.45061   0.09172  -0.14268  -0.19755   0.20929   0.44259   0.56949
+            <.0001    0.0003      .       0.0203    0.0035    0.5735    0.3798    0.2218    0.1949    0.0042    0.0001
+CashTurnoverRate  -0.35564   0.36886   0.36565   1.00000   0.07418  -0.27696  -0.10617  -0.08619  -0.02277   0.34030   0.24003
+            0.0243    0.0192    0.0203      .       0.6492    0.0836    0.5144    0.5969    0.8891    0.0317    0.1357
+Npbeforetax  -0.67613   0.37079   0.45061   0.07418   1.00000  -0.14046  -0.15314   0.08065   0.12767   0.42447   0.59789
+            <.0001    0.0185    0.0035    0.6492      .       0.3873    0.3455    0.6208    0.4324    0.0063    <.0001
+FixedAssetsTurnoverFreq   0.07892  -0.13107   0.09172  -0.27696  -0.14046   1.00000  -0.09785  -0.12601  -0.34232  -0.14399  -0.01061
+            0.6284    0.4201    0.5735    0.0836    0.3873      .       0.5481    0.4385    0.0306    0.3754    0.9482
+Cash       0.12285   0.00418  -0.14268  -0.10617  -0.15314  -0.09785   1.00000  -0.10485   0.32976  -0.18251  -0.02418
+            0.4501    0.9796    0.3798    0.5144    0.3455    0.5481      .       0.5196    0.0377    0.2597    0.8822
+NetValuePerShare(C)  -0.08900  -0.02776  -0.19755  -0.08619   0.08065  -0.12601  -0.10485   1.00000  -0.20511   0.06302   0.16774
+            0.5850    0.8650    0.2218    0.5969    0.6208    0.4385    0.5196      .       0.2042    0.6992    0.3009
+Assets    -0.13477   0.27263   0.20929  -0.02277   0.12767  -0.34232   0.32976  -0.20511   1.00000   0.07570   0.03044
+            0.4070    0.0888    0.1949    0.8891    0.4324    0.0306    0.0377    0.2042      .       0.6424    0.8521
+RetainedEarningstototalAssets  -0.64317   0.39770   0.44259   0.34030   0.42447  -0.14399  -0.18251   0.06302   0.07570   1.00000   0.38945
+            <.0001    0.0110    0.0042    0.0317    0.0063    0.3754    0.2597    0.6992    0.6424      .       0.0130
+NetWorthTurnoverRate(times)  -0.70015   0.46820   0.56949   0.24003   0.59789  -0.01061  -0.02418   0.16774   0.03044   0.38945   1.00000
+            <.0001    0.0023    0.0001    0.1357    <.0001    0.9482    0.8822    0.3009    0.8521    0.0130      .
+                                work.combine mirrors the source script's balanced sample
+
+                                work.combine mirrors the source script's balanced sample
+
+                                                 The BOXPLOT Procedure
+
+Schematic Plots for RetainedEarningstototalAssets
+
+bankrupt              N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+0                    32         0.21         0.29         0.35         0.42         0.63         0.37         0.11
+1                     8         0.07         0.10         0.13         0.16         0.35         0.15         0.09
+------------------------------------------------------------------------------------------------------------
+                                work.combine mirrors the source script's balanced sample
+
+                                                 The BOXPLOT Procedure
+
+Schematic Plots for NetIncometoTotalAssets
+
+bankrupt              N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+0                    32         0.15         0.30         0.42         0.47         0.53         0.39         0.11
+1                     8         0.13         0.17         0.22         0.27         0.30         0.22         0.06
+------------------------------------------------------------------------------------------------------------
+                                work.combine mirrors the source script's balanced sample
+
+                                                 The BOXPLOT Procedure
+
+Schematic Plots for CashFlowtoLiability
+
+bankrupt              N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+0                    32         0.18         0.37         0.45         0.51         0.63         0.43         0.11
+1                     8         0.00         0.06         0.12         0.19         0.22         0.12         0.08
+------------------------------------------------------------------------------------------------------------
+                                work.combine mirrors the source script's balanced sample
+
+                                                 The BOXPLOT Procedure
+
+Schematic Plots for CashTurnoverRate
+
+bankrupt              N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+0                    32         0.20         0.33         0.40         0.48         0.65         0.40         0.10
+1                     8         0.23         0.25         0.30         0.38         0.41         0.31         0.07
+------------------------------------------------------------------------------------------------------------
+                                work.combine mirrors the source script's balanced sample
+
+                                                 The BOXPLOT Procedure
+
+Schematic Plots for Npbeforetax
+
+bankrupt              N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+0                    32         0.21         0.31         0.41         0.49         0.66         0.41         0.13
+1                     8         0.00         0.06         0.15         0.21         0.28         0.14         0.09
+------------------------------------------------------------------------------------------------------------
+                                work.combine mirrors the source script's balanced sample
+
+                                                 The BOXPLOT Procedure
+
+Schematic Plots for NetValuePerShare(C)
+
+bankrupt              N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+0                    32         0.20         0.30         0.38         0.50         0.62         0.40         0.12
+1                     8         0.20         0.27         0.39         0.45         0.53         0.37         0.11
+------------------------------------------------------------------------------------------------------------
+                                work.combine mirrors the source script's balanced sample
+
+                                                 The BOXPLOT Procedure
+
+Schematic Plots for FixedAssetsTurnoverFreq
+
+bankrupt              N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+0                    32         0.17         0.32         0.41         0.48         0.57         0.40         0.11
+1                     8         0.20         0.29         0.44         0.55         0.62         0.42         0.15
+------------------------------------------------------------------------------------------------------------
+                                work.combine mirrors the source script's balanced sample
+
+                                                 The BOXPLOT Procedure
+
+Schematic Plots for Cash
+
+bankrupt              N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+0                    32         0.15         0.29         0.39         0.46         0.57         0.38         0.11
+1                     8         0.22         0.33         0.41         0.53         0.58         0.42         0.13
+------------------------------------------------------------------------------------------------------------
+                                work.combine mirrors the source script's balanced sample
+
+                                                 The BOXPLOT Procedure
+
+Schematic Plots for Assets
+
+bankrupt              N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+0                    32         0.24         0.32         0.39         0.46         0.60         0.40         0.10
+1                     8         0.30         0.31         0.35         0.43         0.47         0.37         0.07
+------------------------------------------------------------------------------------------------------------
+                                work.combine mirrors the source script's balanced sample
+
+                                                 The BOXPLOT Procedure
+
+Schematic Plots for NetWorthTurnoverRate(times)
+
+bankrupt              N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+0                    32         0.21         0.36         0.42         0.50         0.57         0.42         0.09
+1                     8         0.00         0.09         0.22         0.29         0.32         0.19         0.12
+------------------------------------------------------------------------------------------------------------

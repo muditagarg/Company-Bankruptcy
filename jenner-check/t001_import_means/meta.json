@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_import_means",
+  "source_file": "Bankruptcy Code (1).sas",
+  "source_blob_sha": "b8c64d107f3441556f4089e75965b601c5316de0",
+  "source_commit": "ff10ae9660f26e97a7044776a9e9ecc58b8e626c",
+  "notes": "Data-ingestion/QC stage: PROC CONTENTS + PROC MEANS n nmiss on the full 76-ratio financial dataset (Kaggle/UCI Taiwanese bankruptcy-prediction shape). Source used PROC IMPORT from a hardcoded SAS Studio path (data 2.csv); replaced with an inline DATA step (same name-literal column names, 35 synthetic rows) since the CSV was never committed to the repo and the runner uploads only SAS source text."
+}

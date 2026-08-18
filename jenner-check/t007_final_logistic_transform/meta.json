@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_final_logistic_transform",
+  "source_file": "Bankruptcy Code (1).sas",
+  "source_blob_sha": "b8c64d107f3441556f4089e75965b601c5316de0",
+  "source_commit": "ff10ae9660f26e97a7044776a9e9ecc58b8e626c",
+  "notes": "The script's final modeling stage: stepwise PROC LOGISTIC on the balanced 10-variable set, narrowing to a 5-variable work.final, log-transforming the skewed NetWorthTurnoverRate(times) ratio, and refitting PROC LOGISTIC on the transformed variable with PROC BOXPLOT/PROC UNIVARIATE diagnostics in between -- unchanged from the source. Inline DATA step replaces the source's PROC IMPORT."
+}

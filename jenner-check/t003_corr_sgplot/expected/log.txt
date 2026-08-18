@@ -1,0 +1,26 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.bankruptcy
+
+NOTE: Processing inline DATALINES (40 lines)
+
+NOTE: Read 40 rows from DATALINES.
+NOTE: Wrote work.bankruptcy (40 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=SVG).
+NOTE: Option TITLE changed to checking the correlation between these variables.
+NOTE: PROC CORR data=work.bankruptcy
+
+NOTE: ODS plot written: corr_heatmap.spec.json
+NOTE: PROC CORR ODS Graphics generated.
+NOTE: ODS Graphics settings reset to defaults.
+NOTE: ODS Graphics image-name index reset.
+NOTE: ODS Graphics is ON (width=6.4in, height=4.8in, format=SVG).
+NOTE: PROC SGPLOT data=WORK.BANKRUPTCY
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: PROC SGPLOT data=WORK.BANKRUPTCY
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot1.svg
+NOTE: ODS Graphics is OFF.

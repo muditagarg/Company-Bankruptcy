@@ -1,0 +1,179 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: WORK.import
+Observations:  35
+Variables:     78
+
+Variables (in alphabetical order):
+
+  #  Variable                         Type    Len  Format  Label
+---  -------------------------------  ----  -----  ------  -----
+  1  AftertaxnetIR                     Num      8          
+  2  AftertaxNetProfitGrowthRate       Num      8          
+  3  Allocationrateperperson           Num      8          
+  4  Assets                            Num      8          
+  5  AvgCollectionDays                 Num      8          
+  6  bankrupt                          Num      8          
+  7  Borrowingdependency               Num      8          
+  8  Cash                              Num      8          
+  9  CashFlowPerShare                  Num      8          
+ 10  CashFlowRate                      Num      8          
+ 11  CashFlowtoEquity                  Num      8          
+ 12  CashFlowtoLiability               Num      8          
+ 13  CashFlowtoTotalAssets             Num      8          
+ 14  CashReinvestment                  Num      8          
+ 15  CashTurnoverRate                  Num      8          
+ 16  CFOtoAssets                       Num      8          
+ 17  Contingentliabilities             Num      8          
+ 18  ContinuousIR(after tax)           Num      8          
+ 19  ContinuousNetProfitGrowthRate     Num      8          
+ 20  CurrentAssets                     Num      8          
+ 21  CurrentAssetTurnoverRate          Num      8          
+ 22  CurrentLiability                  Num      8          
+ 23  CurrentLiabilitytoAssets          Num      8          
+ 24  CurrentLiabilitytoCurrentAssets   Num      8          
+ 25  CurrentLiabilitytoLiability       Num      8          
+ 26  CurrentRatio                      Num      8          
+ 27  Debtratio                         Num      8          
+ 28  DegreeofFinancialLeverage         Num      8          
+ 29  Equity                            Num      8          
+ 30  EquitytoLongtermLiability         Num      8          
+ 31  FixedAssetsTurnoverFreq           Num      8          
+ 32  GrossProfittoSales                Num      8          
+ 33  InterestbearingdebtIR             Num      8          
+ 34  InterestCoverageRatio             Num      8          
+ 35  InterestExpenseRatio              Num      8          
+ 36  Inventoryaccountsreceivable       Num      8          
+ 37  LiabilitytoEquity                 Num      8          
+ 38  LongtermLiabilitytoCurrentAsset   Num      8          
+ 39  NetIncomeFlag                     Num      8          
+ 40  NetIncometoStockholdersEquity     Num      8          
+ 41  NetIncometoTotalAssets            Num      8          
+ 42  NetValuePerShare(A)               Num      8          
+ 43  NetValuePerShare(B)               Num      8          
+ 44  NetValuePerShare(C)               Num      8          
+ 45  NetWorthTurnoverRate(times)       Num      8          
+ 46  NocreditInterval                  Num      8          
+ 47  Nonindustryincomeandrevenue       Num      8          
+ 48  Npbeforetax                       Num      8          
+ 49  OperatingExpenseRate              Num      8          
+ 50  OperatingFundsLiability           Num      8          
+ 51  Operatingprofit                   Num      8          
+ 52  OperatingProfitGrowthRate         Num      8          
+ 53  Operatingprofitperperson          Num      8          
+ 54  OperatingProfitPerShare           Num      8          
+ 55  OperatingProfitRate               Num      8          
+ 56  PerShareNetprofitbeforetax        Num      8          
+ 57  PretaxnetIR                       Num      8          
+ 58  QuickAssets                       Num      8          
+ 59  QuickAssetTurnoverRate            Num      8          
+ 60  QuickRatio                        Num      8          
+ 61  RealizedSalesGrossMargin          Num      8          
+ 62  RealizedSalesGrossProfitGrowthR   Num      8          
+ 63  RegularNetProfitGrowthRate        Num      8          
+ 64  Researchdevelopexpenserate        Num      8          
+ 65  RetainedEarningstototalAssets     Num      8          
+ 66  RevenuePerShare                   Num      8          
+ 67  ROA(A)                            Num      8          
+ 68  ROA(B)                            Num      8          
+ 69  ROA(C)                            Num      8          
+ 70  TAReturnGRRatio                   Num      8          
+ 71  TAssetGR                          Num      8          
+ 72  Taxrate(A)                        Num      8          
+ 73  TotalassetstoGNPprice             Num      8          
+ 74  Totalexpense                      Num      8          
+ 75  TotalIncome                       Num      8          
+ 76  WorkingCapital                    Num      8          
+ 77  WorkingCapitalTotalAssets         Num      8          
+ 78  WorkingcapitalTurnoverRate        Num      8          
+
+-------------------------------------------------------------------------------
+
+                                                checking missing values
+
+                                                  The MEANS Procedure
+
+ Variable                               N   N Miss
+ -------------------------------------------------
+ bankrupt                              35        0
+ ROA(C)                                35        0
+ ROA(A)                                35        0
+ ROA(B)                                35        0
+ RealizedSalesGrossMargin              35        0
+ OperatingProfitRate                   35        0
+ PretaxnetIR                           35        0
+ AftertaxnetIR                         35        0
+ Nonindustryincomeandrevenue           35        0
+ ContinuousIR(after tax)               35        0
+ OperatingExpenseRate                  35        0
+ Researchdevelopexpenserate            35        0
+ CashFlowRate                          35        0
+ InterestbearingdebtIR                 35        0
+ Taxrate(A)                            35        0
+ NetValuePerShare(B)                   35        0
+ NetValuePerShare(A)                   35        0
+ NetValuePerShare(C)                   35        0
+ CurrentAssets                         35        0
+ Cash                                  35        0
+ CurrentLiabilitytoAssets              35        0
+ OperatingFundsLiability               35        0
+ WorkingCapital                        35        0
+ CashFlowPerShare                      35        0
+ RevenuePerShare                       35        0
+ OperatingProfitPerShare               35        0
+ PerShareNetprofitbeforetax            35        0
+ RealizedSalesGrossProfitGrowthR       35        0
+ OperatingProfitGrowthRate             35        0
+ AftertaxNetProfitGrowthRate           35        0
+ RegularNetProfitGrowthRate            35        0
+ ContinuousNetProfitGrowthRate         35        0
+ TAssetGR                              35        0
+ TAReturnGRRatio                       35        0
+ CashReinvestment                      35        0
+ CurrentRatio                          35        0
+ QuickRatio                            35        0
+ InterestExpenseRatio                  35        0
+ Debtratio                             35        0
+ Assets                                35        0
+ Borrowingdependency                   35        0
+ Contingentliabilities                 35        0
+ Operatingprofit                       35        0
+ Npbeforetax                           35        0
+ Inventoryaccountsreceivable           35        0
+ AvgCollectionDays                     35        0
+ FixedAssetsTurnoverFreq               35        0
+ NetWorthTurnoverRate(times)           35        0
+ Operatingprofitperperson              35        0
+ Allocationrateperperson               35        0
+ WorkingCapitalTotalAssets             35        0
+ QuickAssets                           35        0
+ CurrentLiability                      35        0
+ Equity                                35        0
+ LongtermLiabilitytoCurrentAsset       35        0
+ RetainedEarningstototalAssets         35        0
+ TotalIncome                           35        0
+ Totalexpense                          35        0
+ CurrentAssetTurnoverRate              35        0
+ QuickAssetTurnoverRate                35        0
+ WorkingcapitalTurnoverRate            35        0
+ CashTurnoverRate                      35        0
+ CurrentLiabilitytoLiability           35        0
+ EquitytoLongtermLiability             35        0
+ CashFlowtoTotalAssets                 35        0
+ CashFlowtoLiability                   35        0
+ CFOtoAssets                           35        0
+ CashFlowtoEquity                      35        0
+ CurrentLiabilitytoCurrentAssets       35        0
+ NetIncometoTotalAssets                35        0
+ TotalassetstoGNPprice                 35        0
+ NocreditInterval                      35        0
+ GrossProfittoSales                    35        0
+ NetIncometoStockholdersEquity         35        0
+ LiabilitytoEquity                     35        0
+ DegreeofFinancialLeverage             35        0
+ InterestCoverageRatio                 35        0
+ NetIncomeFlag                         35        0
+ -------------------------------------------------
+
